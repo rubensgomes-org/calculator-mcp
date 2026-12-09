@@ -30,6 +30,14 @@ an `[Unreleased]` section that still holds only the empty `### Added` /
 
 ### Fixed
 
+## [0.0.57] - 2026-12-09
+
+### Added
+
+### Changed
+
+### Fixed
+
 - Upgraded `dnspython` to 2.9.2 and `filelock` to 4.4.1 to fix known
   vulnerabilities.
 
